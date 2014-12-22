@@ -10,7 +10,7 @@ Rock will be built on top of the [Church Theme Framework][1], as well as the [Ch
 
 Rock will also be built with support for the [Theme Hook Alliance][3], this will allow for child themes and plugin developers to have a consistent set of entry points for ease of customization and altering functionality.
 
-Rock will also comply with the theme development guidelines outlined on the [WordPress.org Codex](4).
+Rock will also comply with the theme development guidelines outlined on the [WordPress.org Codex][4].
 
 [1]: http://churchthemes.com/guides/developer/framework/ "Church Theme Framework"
 [2]: http://churchthemes.com/guides/developer/church-theme-content/ "Church Theme Content"
