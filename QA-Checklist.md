@@ -3,7 +3,6 @@
   - [ ] Primary Navigation
 
 - [ ] Homepage
-  - [ ] Carousel
   - [ ] Intro Text
   - [ ] Widget Area
 
