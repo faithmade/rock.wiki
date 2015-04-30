@@ -6,8 +6,6 @@
   - [ ] Intro Text
   - [ ] Widget Area
 
-
------------Start Here----------
 - [ ] Sermons
   - [ ] Sermon Listing Page
   - [ ] Title
@@ -22,6 +20,7 @@
     - [ ] Tags
     - [ ] Categories
 
+-----------Start Here----------
 - [ ] Events
   - [ ] Event Listing Page
   - [ ] Title
