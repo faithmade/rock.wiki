@@ -20,7 +20,6 @@
     - [ ] Tags
     - [ ] Categories
 
------------Start Here----------
 - [ ] Events
   - [ ] Event Listing Page
   - [ ] Title
@@ -32,6 +31,7 @@
   - [ ] Description
   - [ ] Comments
 
+-----------Start Here----------
 - [ ] Blog
   - [ ] Blog Listing Page
   - [ ] Post Title
