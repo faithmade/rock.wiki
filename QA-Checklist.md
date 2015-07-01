@@ -56,7 +56,6 @@
   - [ ] Location Content
   - [ ] Directions
 
------------Start Here----------
 - [ ] Staff
   - [ ] Staff Listing Page
   - [ ] Photo
@@ -66,6 +65,7 @@
   - [ ] Email
   - [ ] Bio
 
+-----------Start Here----------
 - [ ] Contact
   - [ ] Support for Contact Form
 
