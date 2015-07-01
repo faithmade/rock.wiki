@@ -31,7 +31,6 @@
   - [ ] Description
   - [ ] Comments
 
------------Start Here----------
 - [ ] Blog
   - [ ] Blog Listing Page
   - [ ] Post Title
@@ -47,6 +46,7 @@
     - [ ] Bio
     - [ ] Post By Link
 
+-----------Start Here----------
 - [ ] Locations
   - [ ] Location Listing Page
   - [ ] Photo
