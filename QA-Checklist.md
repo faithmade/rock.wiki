@@ -46,7 +46,6 @@
     - [ ] Bio
     - [ ] Post By Link
 
------------Start Here----------
 - [ ] Locations
   - [ ] Location Listing Page
   - [ ] Photo
@@ -57,6 +56,7 @@
   - [ ] Location Content
   - [ ] Directions
 
+-----------Start Here----------
 - [ ] Staff
   - [ ] Staff Listing Page
   - [ ] Photo
