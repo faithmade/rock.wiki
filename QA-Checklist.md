@@ -68,7 +68,6 @@
 - [ ] Contact
   - [ ] Support for Contact Form
 
------------Start Here----------
 - [ ] Footer
   - [ ] Widget Area
   - [ ] Custom Copyright Text
